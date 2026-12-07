@@ -8,7 +8,7 @@
         <version>4.2.0</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
-    <groupId>halima.idouaksim</groupId>
+    <groupId>elkhayatireda</groupId>
     <artifactId>ecom-sec-app</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>ecom-sec-app</name>
